@@ -1,8 +1,5 @@
-title: Jhuebel.github.com
-description: GitHub User Pages
-google_analytics: 
-show_downloads: true
-theme: jekyll-theme-hacker
+title: Jason Huebel
+description: Self-hosted tools, media-server utilities, and experiments
 
 gems:
   - jekyll-mentions

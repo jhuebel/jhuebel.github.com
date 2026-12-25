@@ -1,0 +1,85 @@
+:root {
+  --saltire: #1d3f9a;
+  --navy: #0c1d4d;
+  --teal: #0e4f5c;
+  --purple: #4a2a78;
+  --thistle: #7b52b0;
+  --silver: #d5d9e6;
+  --parchment: #f3f1ec;
+  --ink: #1d1f2b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  line-height: 1.6;
+  /* Scotland Forever tartan (threadcount DB12 K6 DT38 K12 DT8 K6 DP24 G8 DP24 W4 DB10) */
+  background-color: var(--teal);
+  background-image: repeating-linear-gradient(0deg, rgba(23,48,122,.55) 0px 18px, rgba(12,12,16,.55) 18px 27px, rgba(14,79,92,.55) 27px 84px, rgba(12,12,16,.55) 84px 102px, rgba(14,79,92,.55) 102px 114px, rgba(12,12,16,.55) 114px 123px, rgba(74,42,120,.55) 123px 159px, rgba(47,122,69,.55) 159px 171px, rgba(74,42,120,.55) 171px 207px, rgba(244,244,244,.55) 207px 213px, rgba(23,48,122,.55) 213px 228px, rgba(244,244,244,.55) 228px 234px, rgba(74,42,120,.55) 234px 270px, rgba(47,122,69,.55) 270px 282px, rgba(74,42,120,.55) 282px 318px, rgba(12,12,16,.55) 318px 327px, rgba(14,79,92,.55) 327px 339px, rgba(12,12,16,.55) 339px 357px, rgba(14,79,92,.55) 357px 414px, rgba(12,12,16,.55) 414px 423px, rgba(23,48,122,.55) 423px 441px), repeating-linear-gradient(90deg, #17307a 0px 18px, #0c0c10 18px 27px, #0e4f5c 27px 84px, #0c0c10 84px 102px, #0e4f5c 102px 114px, #0c0c10 114px 123px, #4a2a78 123px 159px, #2f7a45 159px 171px, #4a2a78 171px 207px, #f4f4f4 207px 213px, #17307a 213px 228px, #f4f4f4 228px 234px, #4a2a78 234px 270px, #2f7a45 270px 282px, #4a2a78 282px 318px, #0c0c10 318px 327px, #0e4f5c 327px 339px, #0c0c10 339px 357px, #0e4f5c 357px 414px, #0c0c10 414px 423px, #17307a 423px 441px);
+}
+.page {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  max-width: 1100px;
+  margin: 2rem auto;
+  border: 4px double var(--purple);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,.45);
+}
+.sidebar {
+  background: var(--saltire);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1.5rem;
+}
+.sidebar-inner { position: sticky; top: 2rem; }
+.avatar {
+  display: block;
+  margin: 0 auto 1.5rem;
+  width: 100%; max-width: 200px; height: auto; aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid var(--silver);
+  box-shadow: 0 0 0 4px var(--purple), 0 6px 16px rgba(0,0,0,.5);
+}
+.sidebar h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: .06em;
+  text-shadow: 2px 2px 0 var(--navy);
+}
+.tagline { margin: .4rem 0 0; font-style: italic; font-size: 1.15rem; }
+.thistle { margin-top: .8rem; color: var(--silver); letter-spacing: .5em; }
+.parchment {
+  background: var(--parchment);
+  padding: 2rem 2.5rem;
+}
+.parchment > :first-child { margin-top: 0; }
+h2 {
+  color: var(--navy);
+  border-bottom: 2px solid var(--thistle);
+  padding-bottom: .2rem;
+  margin-top: 2rem;
+}
+h2::before { content: "⚜ "; color: var(--thistle); }
+h3 { margin: 1.2rem 0 .1rem; color: var(--purple); }
+h3 + p { margin-top: 0; }
+a { color: var(--saltire); font-weight: bold; }
+a:hover { color: var(--purple); }
+ul { padding-left: 1.2rem; }
+li::marker { color: var(--thistle); content: "✿  "; }
+footer {
+  text-align: center;
+  color: var(--parchment);
+  padding: 1rem 1rem 2.5rem;
+  font-style: italic;
+}
+footer a { color: var(--silver); }
+@media (max-width: 760px) {
+  .page { grid-template-columns: 1fr; margin: 1rem; }
+  .sidebar { padding: 2rem 1rem; }
+  .sidebar-inner { position: static; }
+  .parchment { padding: 1.2rem; }
+}
